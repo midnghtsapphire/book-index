@@ -27,7 +27,7 @@ These fields appear on every row of `book-index.csv` and on every object in `boo
 
 ## Photo caption fields
 
-These fields appear in the photo-caption files. The caption files are skeletons in this pass: headers only, with no photo rows, because no photographs have been added yet.
+These fields appear in the photo-caption files. The caption files carry one row per published photograph (first rows added 5 December 2026).
 
 | Field | Meaning |
 |---|---|
@@ -37,7 +37,13 @@ These fields appear in the photo-caption files. The caption files are skeletons 
 | `chapter` | Chapter name, when it is known from the book or from the index. |
 | `research_areas` | Research area tags for what the photograph shows. |
 | `caption` | A written caption of the photograph (book title, page, chapter, and research area, plus a short description of what is visible). |
-| `photo_type` | One of: `cover`, `spine`, `stamp`, or `page`. |
+| `photo_type` | Kind of photograph: `cover` (including `cover (group)`), `spine`, `stamp`, `page`, `spread`, `crop`, or `enhanced scan`, with a short qualifier in parentheses where useful. |
+| `photo_id` | Stable identifier for the photograph (P01, P02, ...). The CSV and JSON list it first; the Markdown file uses it as a heading. |
+| `page_status` | How the page number was established: `folio visible`, `matched by content` (folio not visible; matched to a photo where it is), `unverified`, or `not applicable (covers)`. |
+| `alt_text` | Long-form description of the image for readers who cannot see it. |
+| `verification` | What is verified from the photo, what is inferred, and what is unverified. |
+| `credit` | Credit line for the book content and the photograph. |
+| `sha256_stripped_file` | SHA-256 of the published (metadata-stripped) image file, for integrity checks. |
 | `public_image_path` | Path to the image file in this repository, relative to the repository root. For *Mysteries of the Ancient World*, photographs (cover, spine, stamp, and interior pages) are stored under `Library/books/mysteries-of-the-ancient-world/`. |
 
 Photographs published here are Audrey Walter-Evans' own photographs of her physical copy. They are credited to the National Geographic Society and published in this repository at her direction.
