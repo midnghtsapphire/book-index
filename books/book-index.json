@@ -1,0 +1,49 @@
+{
+  "schema_note": "Field names and values match books/book-index.csv. Field descriptions are in books/schema.md. This file adds no facts beyond that spreadsheet.",
+  "source_csv": "books/book-index.csv",
+  "entry_count": 3,
+  "entries": [
+    {
+      "title": "Mysteries of the Ancient World",
+      "author_editor": "National Geographic Society, Special Publications Division (ed. Robert L. Breeden)",
+      "photographer": "James P. Blair (contributing photographer; dust-jacket photograph)",
+      "publisher": "National Geographic Society",
+      "year": "1979",
+      "edition_printing": "1979 publication, 223 pp; 1985 second printing also reported",
+      "isbn": "0870442546 (1979); 0870442597 (1985 second printing)",
+      "lc_call_number": "CB311 .M92 1979",
+      "museum_provenance_stamps": "A copy in this collection is museum-deaccessioned and stamped Property of GVM (GVM unidentified)",
+      "relevant_chapters_pages_linear_a_undeciphered": "Minoans: A Joyous People Vanishes in Myth, pp. 124-143. LibraryCat reader note on p. 136: Minoan script is not deciphered; Phaistos Disc described as 241 pictographs from 45 stamps. Linear A / Linear B named in the text: unconfirmed. Other chapters that may touch scripts, not yet checked against the book: Ancient India (Indus); Mycenaeans (possible Linear B); Etruscans; Easter Island (possible rongorongo); Egypt's Pyramids (possible hieroglyphs).",
+      "research_areas": "Linear A; undeciphered languages; ancient civilizations; Minoan; other (Phaistos Disc)",
+      "photo_documentation": ""
+    },
+    {
+      "title": "As We Live and Breathe: The Challenge of Our Environment",
+      "author_editor": "National Geographic Society, Special Publications Division; foreword by Gilbert M. Grosvenor",
+      "photographer": "James P. Blair (principal / chief photographer)",
+      "publisher": "National Geographic Society, Washington",
+      "year": "1971",
+      "edition_printing": "unknown (1971 publication, 239 pp)",
+      "isbn": "0870440977 (ISBN-13 9780870440977)",
+      "lc_call_number": "GF75 .A8",
+      "museum_provenance_stamps": "unknown",
+      "relevant_chapters_pages_linear_a_undeciphered": "none identified (environmental collection, not a script or early-civilization volume)",
+      "research_areas": "other",
+      "photo_documentation": ""
+    },
+    {
+      "title": "Our Threatened Inheritance: Natural Treasures of the United States",
+      "author_editor": "Ron Fisher (b. 1938)",
+      "photographer": "James P. Blair",
+      "publisher": "National Geographic Society, Special Publications Division, Washington, D.C.",
+      "year": "1984",
+      "edition_printing": "unknown (c. 1984, 393 pp reported; library binding also exists)",
+      "isbn": "087044512X (trade); 0870445138 (library binding)",
+      "lc_call_number": "QH76 .F57 1984",
+      "museum_provenance_stamps": "unknown",
+      "relevant_chapters_pages_linear_a_undeciphered": "none identified (U.S. natural treasures / conservation volume)",
+      "research_areas": "other",
+      "photo_documentation": ""
+    }
+  ]
+}

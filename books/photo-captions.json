@@ -1,0 +1,6 @@
+{
+  "schema_note": "Field names match the header row of books/photo-captions.csv. Field descriptions are in books/schema.md. This file adds no photograph rows; none were on hand when it was first added.",
+  "source_csv": "books/photo-captions.csv",
+  "entry_count": 0,
+  "entries": []
+}
